@@ -1,9 +1,9 @@
 import os
 
 ENTRY = (
-    "★★☆☆☆ Generous tipper, terrible planner: $6.50 oat latte daily, "
-    "a 'free trial' charging $11.99 since June, and he just asked ME "
-    "where the rent went."
+    "★☆☆☆☆ $14.99/mo for a meditation app untouched since March, then a $20 tip "
+    "at 2 a.m. to the burrito guy for 'emotional support.' Sir, I am the support. "
+    "Would not be carried again."
 )
 
 
