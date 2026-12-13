@@ -1,3 +1,5 @@
+"""One-line Yelp review from the wallet: subscriptions, tips, support."""
+
 import os
 
 ENTRY = (
